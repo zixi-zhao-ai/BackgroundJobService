@@ -129,7 +129,7 @@ This service accepts a job request, returns a `jobId` immediately, and executes 
 
 ## 🛠 Tech Stack
 
-- ASP.NET Core (.NET 8)
+- ASP.NET Core (.NET 10)
 - EF Core + SQLite
 - Serilog
 - Polly
